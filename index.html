@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>X Clone UI</title>
+        <link rel="stylesheet" href="src/output.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body class="bg-black text-white">
+        <div class="flex justify-center w-full min-h-screen bg-black overflow-x-hidden">
+                <div class="flex w-full max-w-7xl px-2 sm:px-4 lg:px-8">
+                        <!-- Left Sidebar -->
+                        <div
+                                class="first  sm:flex flex-col items-end w-[80px] lg:w-[250px] border-r border-gray-800 py-4">
+
+                                <!-- Logo -->
+                                <div class="logo flex justify-center lg:justify-start w-full mb-6 px-3">
+                                        <img src="logo.png" alt="X Logo"
+                                                class="w-8 invert sm:w-10 lg:w-12 h-auto object-contain hover:opacity-90 transition-opacity duration-300 cursor-pointer">
+                                </div>
+
+                                <!-- Navigation -->
+                                <ul class="flex flex-col  text-2xl space-y-2 w-full items-start">
+                                        <li
+                                                class="flex items-center gap-3 justify-center lg:justify-start w-full lg:w-fit px-4 hover:bg-gray-900 hover:rounded-full py-3 cursor-pointer">
+                                                <span class="text-3xl material-symbols-outlined">home</span><span
+                                                        class="hidden lg:block">Home</span>
+                                        </li>
+                                        <li
+                                                class="flex items-center gap-3 justify-center lg:justify-start w-full lg:w-fit px-4 hover:bg-gray-900 hover:rounded-full py-3 cursor-pointer">
+                                                <span class="text-3xl material-symbols-outlined">search</span><span
+                                                        class="hidden lg:block">Explore</span>
+                                        </li>
+                                        <li
+                                                class="flex items-center gap-3 justify-center lg:justify-start w-full lg:w-fit px-4 hover:bg-gray-900 hover:rounded-full py-3 cursor-pointer">
+                                                <span
+                                                        class="text-3xl material-symbols-outlined">notifications</span><span
+                                                        class="hidden lg:block">Notifications</span>
+                                        </li>
+                                        <li
+                                                class="flex items-center gap-3 justify-center lg:justify-start w-full lg:w-fit px-4 hover:bg-gray-900 hover:rounded-full py-3 cursor-pointer">
+                                                <span class="text-3xl material-symbols-outlined">list</span><span
+                                                        class="hidden lg:block">Lists</span>
+                                        </li>
+                                        <li
+                                                class="flex items-center gap-3 justify-center lg:justify-start w-full lg:w-fit px-4 hover:bg-gray-900 hover:rounded-full py-3 cursor-pointer">
+                                                <span class="text-3xl material-symbols-outlined">bookmark</span><span
+                                                        class="hidden lg:block">Bookmarks</span>
+                                        </li>
+                                        <li
+                                                class="flex items-center gap-3 justify-center lg:justify-start w-full lg:w-fit px-4 hover:bg-gray-900 hover:rounded-full py-3 cursor-pointer">
+                                                <span
+                                                        class="text-3xl material-symbols-outlined">account_circle</span><span
+                                                        class="hidden lg:block">Profile</span>
+                                        </li>
+                                        <li
+                                                class="flex items-center gap-3 justify-center lg:justify-start w-full lg:w-fit px-4 hover:bg-gray-900 hover:rounded-full py-3 cursor-pointer">
+                                                <span class="text-3xl material-symbols-outlined">more</span><span
+                                                        class="hidden lg:block">More</span>
+                                        </li>
+
+                                        <!-- Post Button -->
+                                        <li class="w-full flex justify-center lg:justify-start">
+                                                <button
+                                                        class="bg-blue-600 text-white text-lg rounded-full py-2 lg:py-3 px-5 lg:px-16 font-semibold mt-4 hover:bg-blue-700 transition">
+                                                        <span class="hidden lg:block">Post</span>
+                                                        <span
+                                                                class="lg:hidden material-symbols-outlined text-3xl">edit</span>
+                                                </button>
+                                        </li>
+                                </ul>
+                        </div>
+
+                        <!-- Center Feed -->
+                        <div class="second flex-1 border-x border-gray-800 min-w-0">
+                                <!-- Tabs -->
+                                <div class="top flex p-3 justify-around font-semibold text-lg relative">
+                                        <div class="w-1/2 text-center cursor-pointer hover:bg-gray-900 py-2 rounded">For
+                                                You</div>
+                                        <div class="w-1/2 text-center cursor-pointer hover:bg-gray-900 py-2 rounded">
+                                                Following</div>
+                                        <div class="absolute w-16 h-[3px] bg-blue-500 bottom-0 left-[20%] rounded-full">
+                                        </div>
+                                </div>
+
+                                <div class="h-[1px] bg-gray-700 w-full"></div>
+
+                                <!-- What's Happening -->
+                                <div class="whatishapp flex gap-3 p-4 border-b border-gray-800">
+                                        <img class="h-10 w-10 rounded-full" src="img.jpg" alt="">
+                                        <div class="flex-1">
+                                                <input class="w-full bg-black text-xl outline-none placeholder-gray-400"
+                                                        placeholder="What is happening?">
+                                                <div class="text-blue-600 flex items-center gap-2 mt-2 text-sm">
+                                                        <span class="material-symbols-outlined">globe_asia</span>
+                                                        <span>Everyone can reply</span>
+                                                </div>
+                                                <div class="h-[1px] bg-gray-700 my-3"></div>
+                                                <div class="flex gap-3 text-blue-400">
+                                                        <span
+                                                                class="material-symbols-outlined cursor-pointer">image</span>
+                                                        <span
+                                                                class="material-symbols-outlined cursor-pointer">gif</span>
+                                                        <span
+                                                                class="material-symbols-outlined cursor-pointer">ballot</span>
+                                                        <span
+                                                                class="material-symbols-outlined cursor-pointer">sentiment_satisfied</span>
+                                                        <span
+                                                                class="material-symbols-outlined cursor-pointer">calendar_month</span>
+                                                        <span
+                                                                class="material-symbols-outlined cursor-pointer">pin_drop</span>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Posts -->
+                                <div class="posts divide-y divide-gray-800 overflow-y-auto max-h-[85vh]">
+                                        <!-- Post 1 -->
+                                        <div class="post flex p-4">
+                                                <img class="h-10 w-10 rounded-full mr-3" src="img.jpg" alt="">
+                                                <div class="flex-1">
+                                                        <div><span class="font-bold hover:underline cursor-pointer">non
+                                                                        aesthetic</span><span
+                                                                        class="text-gray-500 ml-2">· 6h</span></div>
+                                                        <p class="mt-1">Legend</p>
+                                                        <div class="posting my-3">
+                                                                <img class="rounded-xl w-full max-h-[400px] object-cover"
+                                                                        src="img.jpg" alt="">
+                                                        </div>
+                                                        <div
+                                                                class="icons flex justify-between text-gray-500 text-sm mt-2">
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">chat_bubble</span>1k
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">repeat</span>1k
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">favorite</span>1k
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">bar_chart</span>1k
+                                                                </div>
+                                                        </div>
+                                                </div>
+                                        </div>
+
+                                        <!-- Post 2 -->
+                                        <div class="post flex p-4">
+                                                <img class="h-10 w-10 rounded-full mr-3" src="img2.jpg" alt="">
+                                                <div class="flex-1">
+                                                        <div><span
+                                                                        class="font-bold hover:underline cursor-pointer">coding.daily</span><span
+                                                                        class="text-gray-500 ml-2">· 2h</span></div>
+                                                        <p class="mt-1">Practice makes perfect 👨‍💻</p>
+                                                        <div class="posting my-3">
+                                                                <img class="rounded-xl w-full max-h-[400px] object-cover"
+                                                                        src="codepic.jpg" alt="">
+                                                        </div>
+                                                        <div
+                                                                class="icons flex justify-between text-gray-500 text-sm mt-2">
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">chat_bubble</span>150
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">repeat</span>210
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">favorite</span>1.2k
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">bar_chart</span>30k
+                                                                </div>
+                                                        </div>
+                                                </div>
+                                        </div>
+
+                                        <!-- Post 3 -->
+                                        <div class="post flex p-4">
+                                                <img class="h-10 w-10 rounded-full mr-3" src="img3.jpg" alt="">
+                                                <div class="flex-1">
+                                                        <div><span
+                                                                        class="font-bold hover:underline cursor-pointer">shadan.dev</span><span
+                                                                        class="text-gray-500 ml-2">· 1d</span></div>
+                                                        <p class="mt-1">Building X UI clone with Tailwind CSS 🚀</p>
+                                                        <div class="posting my-3">
+                                                                <img class="rounded-xl w-full max-h-[400px] object-cover"
+                                                                        src="ui.jpg" alt="">
+                                                        </div>
+                                                        <div
+                                                                class="icons flex justify-between text-gray-500 text-sm mt-2">
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">chat_bubble</span>350
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">repeat</span>700
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">favorite</span>3k
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">bar_chart</span>100k
+                                                                </div>
+                                                        </div>
+                                                </div>
+                                        </div>
+
+                                        <div class="post flex p-4">
+                                                <img class="h-10 w-10 rounded-full mr-3" src="img.jpg" alt="">
+                                                <div class="flex-1">
+                                                        <div><span class="font-bold hover:underline cursor-pointer">non
+                                                                        aesthetic</span><span
+                                                                        class="text-gray-500 ml-2">· 6h</span></div>
+                                                        <p class="mt-1">Legend</p>
+                                                        <div class="posting my-3">
+                                                                <img class="rounded-xl w-full max-h-[400px] object-cover"
+                                                                        src="img.jpg" alt="">
+                                                        </div>
+                                                        <div
+                                                                class="icons flex justify-between text-gray-500 text-sm mt-2">
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">chat_bubble</span>1k
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">repeat</span>1k
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">favorite</span>1k
+                                                                </div>
+                                                                <div class="flex items-center gap-1"><span
+                                                                                class="material-symbols-outlined">bar_chart</span>1k
+                                                                </div>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                </div>
+
+
+
+                        </div>
+
+                        <!-- Right Sidebar -->
+                        <div class="third hidden lg:block w-[350px] px-4 py-4">
+                                <div class="sticky top-0 z-10 bg-black pb-4">
+                                        <input type="text"
+                                                class="w-full rounded-full bg-gray-900 text-white px-4 py-2 placeholder-gray-400 outline-none"
+                                                placeholder="Search">
+                                </div>
+
+                                <div class="whats bg-[#16181c] rounded-xl mt-4 py-4">
+                                        <h1 class="text-xl font-bold px-3 mb-3">What's happening</h1>
+                                        <div class="space-y-2">
+                                                <div class="p-3 hover:bg-gray-800 cursor-pointer rounded-md">
+                                                        <div class="text-sm text-gray-400">Trending in India</div>
+                                                        <div class="font-bold">#Orry</div>
+                                                        <div class="text-sm text-gray-400">40.2k Posts</div>
+                                                </div>
+                                                <div class="p-3 hover:bg-gray-800 cursor-pointer rounded-md">
+                                                        <div class="text-sm text-gray-400">Trending in India</div>
+                                                        <div class="font-bold">#Shadan</div>
+                                                        <div class="text-sm text-gray-400">40.2k Posts</div>
+                                                </div>
+                                                <div class="p-3 hover:bg-gray-800 cursor-pointer rounded-md">
+                                                        <div class="text-sm text-gray-400">Trending in India</div>
+                                                        <div class="font-bold">#Coding</div>
+                                                        <div class="text-sm text-gray-400">40.2k Posts</div>
+                                                </div>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </div>
+</body>
+
+</html>
